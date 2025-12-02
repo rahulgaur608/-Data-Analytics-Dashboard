@@ -1,0 +1,7 @@
+.bar-container {
+    padding: 1rem;
+    /* Reduced from 1.5rem */
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}

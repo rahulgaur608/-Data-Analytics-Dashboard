@@ -1,0 +1,123 @@
+.insights-panel {
+    padding: 0.75rem;
+    /* Further reduced from 1rem */
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+    background: white;
+}
+
+.insights-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    /* Further reduced from 1rem */
+}
+
+.insights-title-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-primary);
+}
+
+.insights-title-wrapper h3 {
+    font-size: 0.9rem;
+    /* Further reduced */
+}
+
+.insights-icon {
+    color: var(--accent-secondary);
+}
+
+.live-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.65rem;
+    /* Further reduced */
+    font-weight: 600;
+    color: var(--accent-success);
+    background: #ecfdf5;
+    padding: 0.15rem 0.5rem;
+    border-radius: 20px;
+}
+
+.pulse-dot {
+    width: 4px;
+    height: 4px;
+    background-color: var(--accent-success);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+    }
+
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+    }
+
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+    }
+}
+
+.insights-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    /* Further reduced from 0.75rem */
+}
+
+.insight-item {
+    background: #f8fafc;
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 0.75rem;
+    /* Further reduced vertical padding */
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.insight-item:hover {
+    background: #f1f5f9;
+    transform: translateX(2px);
+    border-color: #cbd5e1;
+}
+
+.insight-item p {
+    margin: 0;
+    font-size: 0.8rem;
+    /* Further reduced from 0.85rem */
+    color: var(--text-primary);
+    flex: 1;
+    padding-right: 0.5rem;
+    word-break: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.4;
+}
+
+.insight-arrow {
+    color: var(--text-tertiary);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    width: 14px;
+    height: 14px;
+}
+
+.insight-item:hover .insight-arrow {
+    opacity: 1;
+    color: var(--accent-primary);
+}
