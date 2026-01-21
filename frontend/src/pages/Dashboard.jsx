@@ -1,14 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
 import { Activity, Users, DollarSign, TrendingUp } from 'lucide-react';
-import Sidebar from './components/Sidebar';
-import TopBar from './components/TopBar';
-import UploadModal from './components/UploadModal';
-import KPICard from './components/KPICard';
-import SalesChart from './components/SalesChart';
-import InsightsPanel from './components/InsightsPanel';
-import SatisfactionRadar from './components/SatisfactionRadar';
-import CategoryBarChart from './components/CategoryBarChart';
+import Sidebar from '../components/Sidebar';
+import TopBar from '../components/TopBar';
+import UploadModal from '../components/UploadModal';
+import KPICard from '../components/KPICard';
+import SalesChart from '../components/SalesChart';
+import InsightsPanel from '../components/InsightsPanel';
+import SatisfactionRadar from '../components/SatisfactionRadar';
+import CategoryBarChart from '../components/CategoryBarChart';
+import AnalyticsView from './Analytics';
+import ReportsView from './Reports';
 import './Dashboard.css';
 
 const Dashboard = () => {
